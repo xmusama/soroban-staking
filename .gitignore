@@ -1,0 +1,15 @@
+/target/
+/Cargo.lock
+
+# Soroban unit tests can generate local snapshots.
+**/test_snapshots/
+
+# Frontend dependencies and builds.
+/frontend/node_modules/
+/frontend/dist/
+/frontend/*.tsbuildinfo
+
+# Local editor and OS files.
+.DS_Store
+*.swp
+*.swo
